@@ -49,8 +49,17 @@ curl -X POST -H "Content-Type: application/json" -d @examples/create-3-5-10.json
 curl -X GET -H "Content-Type: application/json" -k https://localhost:7473/neo4location/trajectories
 ```
 
-##Get Trajectores from user 000
+##Get All Trajectores from user 000
 ```shell 
 curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?username=000"
 ```
 
+##Get Trajectores Given Bbox and Timestamp range
+```shell 
+curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?lat=lat1&lon=lon1&lat=lat2&lon=lon2&timestamp=2000&timestamp=3000"
+```
+
+##Get k most Trajectories:
+```shell 
+curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?lat=lat1&lon=lon1&lat=lat2&lon=lon2&timestamp=2000&timestamp=3000"
+```
