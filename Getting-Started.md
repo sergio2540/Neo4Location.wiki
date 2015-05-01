@@ -2,23 +2,23 @@
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.0&architecture=x32)
 2. Extract ```.zip```
-3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1\plugins```
-4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.1\conf\neo4j-server.properties```
+3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) and [Neo4j Spatial](https://github.com/neo4j-contrib/m2/blob/master/releases/org/neo4j/neo4j-spatial/0.14-neo4j-2.2.0/neo4j-spatial-0.14-neo4j-2.2.0-server-plugin.zip?raw=true) to ```neo4j-community-2.2.0\plugins```
+4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.0\conf\neo4j-server.properties```
 5. Run neo4j
 ```shell
-cd ./neo4j-community-2.2.1/bin/
+cd ./neo4j-community-2.2.0/bin/
 Neo4j.bat
 ```
 
 # Installing Neo4Location in Linux 
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.0&flavour=unix)
-2. ```tar -xvzf neo4j-community-2.2.1-unix.tar.gz```
-3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1/plugins```
-4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.1/conf\neo4j-server.properties```
+2. ```tar -xvzf neo4j-community-2.2.0-unix.tar.gz```
+3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) and [Neo4j Spatial](https://github.com/neo4j-contrib/m2/blob/master/releases/org/neo4j/neo4j-spatial/0.14-neo4j-2.2.0/neo4j-spatial-0.14-neo4j-2.2.0-server-plugin.zip?raw=true) to ```neo4j-community-2.2.0/plugins```
+4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.0/conf\neo4j-server.properties```
 5. Run neo4j
 ```shell
-cd ./neo4j-community-2.2.1/bin/
+cd ./neo4j-community-2.2.0/bin/
 neo4j start
 ```
 
@@ -34,9 +34,9 @@ password: neo4j
 Requests should include an Authorization header, with a value of Basic <payload>, where "payload" is a base64 encoded string of "username:password"
 
 ##Disabling auth
-Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled=false``` in file ```neo4j-community-2.2.1\conf\neo4j-server.properties```
+Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled=false``` in file ```neo4j-community-2.2.0\conf\neo4j-server.properties```
 
-#API (with auth disabled)
+#API
 
 ##Create trajectories
 
