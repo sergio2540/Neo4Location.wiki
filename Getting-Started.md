@@ -36,13 +36,12 @@ Requests should include an Authorization header, with a value of Basic <payload>
 ##Disabling auth
 Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled=false``` in file ```neo4j-community-2.2.1\conf\neo4j-server.properties```
 
-#API
+#API (with auth disabled)
 
 ##Create trajectories
 
 ```shell 
-auth=$(echo "neo4j:neo4j"| base64)
-curl -X POST -H "Authorization: Basic $auth" -H "Content-Type: application/json" -d examples/create-3-5-10.json -k https://localhost:7473/neo4location/trajectories
+curl -X POST -H "Content-Type: application/json" -d examples/create-3-5-10.json -k https://localhost:7473/neo4location/trajectories
 ```
 
 
