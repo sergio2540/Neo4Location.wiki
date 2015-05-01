@@ -51,6 +51,6 @@ curl -X GET -H "Content-Type: application/json" -k https://localhost:7473/neo4lo
 
 ##Get Trajectores from user 000
 ```shell 
-curl -X GET -H "Content-Type: application/json" -k https://localhost:7473/neo4location/trajectories?username=000
+curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?username=000"
 ```
 
