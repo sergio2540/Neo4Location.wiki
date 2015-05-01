@@ -1,6 +1,4 @@
-#Getting Started
-
-## Installing Neo4Location in Windows 
+# Installing Neo4Location in Windows 
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.1&architecture=x32)
 2. Extract ```.zip```
@@ -11,9 +9,8 @@
 cd ./neo4j-community-2.2.1/bin/
 Neo4j.bat
 ```
- 
 
-## Installing Neo4Location in Linux 
+# Installing Neo4Location in Linux 
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.1&flavour=unix)
 2. ```tar -xvzf neo4j-community-2.2.1-unix.tar.gz```
@@ -25,21 +22,21 @@ cd ./neo4j-community-2.2.1/bin/
 neo4j start
 ```
 
-##Auth
+#Auth
 
-###Default Login
+##Default Login
 
 username: neo4j
 
 password: neo4j
 
-###REST API
+##REST API
 Requests should include an Authorization header, with a value of Basic <payload>, where "payload" is a base64 encoded string of "username:password"
 
-###Disabling auth
+##Disabling auth
 Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled=false``` in file ```neo4j-community-2.2.1\conf\neo4j-server.properties```
 
-##API
+#API
 
 ##Create trajectories
 
