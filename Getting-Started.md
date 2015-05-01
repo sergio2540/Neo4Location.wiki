@@ -42,7 +42,7 @@ Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled
 
 ```shell 
 auth=$(echo "neo4j:neo4j"| base64)
-curl -X POST -H "Authorization: Basic $auth" -H "Content-Type: application/json" -d examples/create-3-5-10.json https://localhost:7473/neo4location/trajectories
+curl -X POST -H "Authorization: Basic $auth" -H "Content-Type: application/json" -d examples/create-3-5-10.json -k https://localhost:7473/neo4location/trajectories
 ```
 
 
