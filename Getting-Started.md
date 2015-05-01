@@ -38,33 +38,3 @@ Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled
 
 #API
 
-##Create trajectories
-
-```shell 
-curl -X POST -H "Content-Type: application/json" -d @examples/create-3-5-10.json -k https://localhost:7473/neo4location/trajectories
-```
-
-##Get all trajectories
-```shell 
-curl -X GET -H "Content-Type: application/json" -k https://localhost:7473/neo4location/trajectories
-```
-
-##Get all trajectores from user 000
-```shell 
-curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?username=000"
-```
-
-##Get trajectores Bbox and Timestamp range
-```shell 
-curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?lat=lat1&lon=lon1&lat=lat2&lon=lon2&timestamp=2000&timestamp=3000"
-```
-
-##Get n most Trajectories:
-```shell 
-curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?lat=20&lat=50&lon=80&lon=23&lat=20&lat=50&lon=80&lon=23&sum=indegree &limit=k"
-```
-
-##Get filtering Trajectories:
-```shell 
-curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?username=000&skip=2&limit=5"
-```
