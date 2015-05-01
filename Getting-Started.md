@@ -2,7 +2,7 @@
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.1&architecture=x32)
 2. Extract ```.zip```
-3. Add [Neo4Location jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1\plugins```
+3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1\plugins```
 4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.1\conf\neo4j-server.properties```
 5. Run neo4j
 ```shell
@@ -14,7 +14,7 @@ Neo4j.bat
 
 1. [Download Neo4j](http://neo4j.com/download-thanks/?edition=community&release=2.2.1&flavour=unix)
 2. ```tar -xvzf neo4j-community-2.2.1-unix.tar.gz```
-3. Add [Neo4Location jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1/plugins```
+3. Add [neo4location.jar](https://github.com/sergio2540/Neo4Location/raw/master/neo4location.jar) to ```neo4j-community-2.2.1/plugins```
 4. Add line ```org.neo4j.server.thirdparty_jaxrs_classes=org.neo4location.server.plugins=/neo4location``` to file ```neo4j-community-2.2.1/conf\neo4j-server.properties```
 5. Run neo4j
 ```shell
