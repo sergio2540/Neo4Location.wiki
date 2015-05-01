@@ -63,3 +63,8 @@ curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4l
 ```shell 
 curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?lat=lat1&lon=lon1&lat=lat2&lon=lon2&timestamp=2000&timestamp=3000"
 ```
+
+##Get filtering Trajectories:
+```shell 
+curl -X GET -H "Content-Type: application/json" -k "https://localhost:7473/neo4location/trajectories?username=000&skip=2&limit=5"
+```
