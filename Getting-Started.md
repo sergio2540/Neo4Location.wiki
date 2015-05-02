@@ -36,5 +36,5 @@ Requests should include an Authorization header, with a value of Basic <payload>
 ##Disabling auth
 Replace ```dbms.security.auth_enabled=true``` with ```dbms.security.auth_enabled=false``` in file ```neo4j-community-2.2.0\conf\neo4j-server.properties```
 
-#API
+#[API](https://github.com/sergio2540/Neo4Location/wiki/API)
 
